@@ -1,7 +1,7 @@
 # Azure Active Directory App permissions
 The following permissions are configured in the SPAdminBot. 
 
-##Add the Microsoft Graph:
+## Add the Microsoft Graph:
 * Read files in all site collections (preview)
 * Read and write files in all site collections (preview)
 * Read files that the user selects (preview)
@@ -24,7 +24,7 @@ The following permissions are configured in the SPAdminBot.
 * Sign users in
 * Access user's data anytime
 
-##Add Office 365 SharePoint Online (Microsoft.SharePoint)
+## Add Office 365 SharePoint Online (Microsoft.SharePoint)
 Application Permissions
 * Read user profiles
 * Read and write user profiles
@@ -48,5 +48,5 @@ Delegated Permissions
 * Read and write managed metadata
 * Read managed metadata
 
-##Windows Azure Active Directory (Microsoft.Azure.ActiveDirectory)
+## Windows Azure Active Directory (Microsoft.Azure.ActiveDirectory)
 * Sign in and read user profile

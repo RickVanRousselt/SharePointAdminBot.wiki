@@ -1,12 +1,12 @@
-#Fork the repository
+# Fork the repository
 
 First thing you have to do is fork the repository. This can easily be done in the GitHub website. If you don’t have an account yet, then you should first create one. Go to the SPAdminBot repo and press the fork button. It’s the big button in the top right. This will create a branch of the repository in your own set of repositories. 
-#Create an Azure Webapp
+# Create an Azure Webapp
 If you search in the Azure Marketplace for Web App then the first one you find is an Azure Web App. This is a website hosted in Azure. 
  ![alt tag](http://www.rickvanrousselt.com/wp-content/uploads/sites/2/2017/03/clip_image002.jpg)
 Click on create and you can fill in the details of your web app. Below is a screenshot of the things I filled in. And here’s a tip. Try to always put items that group together in a separate resource group. When you want to stop your testing then they are easily removed all together by removing the resource group. Instead of deleting them one by one which sometimes can take forever.
   ![alt tag](http://www.rickvanrousselt.com/wp-content/uploads/sites/2/2017/03/clip_image004.jpg)
-#Create your own bot
+# Create your own bot
 Login with your account to the https://dev.botframework.com/ site. Here you are able to create your own bot. Click on “Register a bot” and fill in the form. Choose a name you want to give to your bot and for the bot handle you need to specify an easy name. This is used in the url for your bot so choose something simple. If you want you can also fill in a description. The messaging endpoint is where the bot framework will send the messages it receives to. So in this case take the url from the webapp you created earlier (the url can be found in the overview page of your web app in Azure) and add "api/messages” and off course make it ‘https’ to it. The Url will look something like this: https://<yourwebapp>.azurewebsites.net/api/messages. 
 Now you need to create an app id and secret. Microsoft has made this real easy so just click on the button “Create Microsoft App ID and password” and it will take you to another screen that will create you an app id and secret. Don’t forget to copy these somewhere because you will need them later on. 
 Optional: If you want you can add an app insights key. You can reuse the app insights key from the web app you created earlier. The key can be found under the properties menu when you open up the app insights in Azure.
@@ -30,7 +30,7 @@ Now your version of the SPAdminBot is deployed to your azure web app. Now on to 
 
 
 
-#Application settings
+# Application settings
 Open up the web app’s application settings and enter the following information:
 BotId: The bot handle you defined when registering the bot.
 MicrosoftAppId: The app id you got when you registered the bot
@@ -45,5 +45,5 @@ iKey:  your Application insights instrumentation key
 
 Now you are up and running. If you go back to where you created the bot under the ‘My Bots’ menu you can test your bot. This now returns ‘accepted’ when you hit the test button and you should get a response when talking to the bot.
 Now you have your own version of the SPAdminBot up and running.
-###Optional
+### Optional
 The only thing that is not configured to run on your credentials is LUIS. If you want to set this to your own LUIS app go to https://www.luis.ai create a new app and update the id and secret in the RootLuisDialog class. I’ve added the app data json file to the GitHub repository and will keep it updated as project evolves. 
