@@ -1,4 +1,4 @@
-#Azure Active Directory App permissions
+# Azure Active Directory App permissions
 The following permissions are configured in the SPAdminBot. 
 
 ##Add the Microsoft Graph:
