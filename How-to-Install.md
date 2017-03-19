@@ -1,4 +1,5 @@
-Fork the repository
+#Fork the repository
+
 First thing you have to do is fork the repository. This can easily be done in the GitHub website. If you don’t have an account yet, then you should first create one. Go to the SPAdminBot repo and press the fork button. It’s the big button in the top right. This will create a branch of the repository in your own set of repositories. 
 #Create an Azure Webapp
 If you search in the Azure Marketplace for Web App then the first one you find is an Azure Web App. This is a website hosted in Azure. 
